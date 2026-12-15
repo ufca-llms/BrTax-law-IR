@@ -1,0 +1,25 @@
+{
+  "reproduction_inputs": {
+    "filename": "reproduction-inputs.zip",
+    "sha256": "19bcfa9b7fe422a9a3509bea10d973dded94435d9d88cabcce704765813704d5",
+    "public_url": null,
+    "files": {
+      "provenance.json": "fe871cd4c04b3a8ca20099a91e0b61b31a1a2b08f71db469848568650d87228d",
+      "scores.jsonl": "e91a6bdf64c922ec3be7c12ee351197ce997b1e0ab0ff1e09c2c9f12b2695023",
+      "humans.jsonl": "6e0227a3546eb8a313606a099b7c095a5eb62afdde93aa17f08e1facc19050d3",
+      "selection.jsonl": "5e983b71daca300c75f1b2e1e5609b27d91e3120a87deb2b58cc57d8a5d66e61"
+    }
+  },
+  "rankings": [
+    {
+      "filename": "brtax-law-runs.zip",
+      "sha256": "d9cf402b6bda85325bb2a58609fe41dda3419ff8a875d699ad555a1de621ad6a",
+      "public_url": null
+    },
+    {
+      "filename": "BRTaxLawRetrieval_results.json",
+      "sha256": "17fb2c61b7d381a7038036dddcfcf36b2285954f460b3d3e349e6ca747facbe5",
+      "public_url": null
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "circ_bc_3432_20090203.xml#art2": {
+    "before_sha256": "414d7217e9345abdaa1b3b672804e0750b354cec013f559853c12de759de6a0f",
+    "continuation_sha256": "172a39767701f31dd7d827c05f3df67769bde02ad279fd311ac02cbbed3ff30a",
+    "block_count": 3,
+    "line_count": 4
+  },
+  "circ_bc_3432_20090203.xml#art3": {
+    "before_sha256": "a02a163ffa57225e17e1af1e991a3f80b4065a1ad27e52d3f0407b10f01a268a",
+    "continuation_sha256": "b701157b9a66246b0367fb88f31f20511900984da092b978085f530e1aa24735",
+    "block_count": 4,
+    "line_count": 5
+  },
+  "circ_bc_3432_20090203.xml#art4": {
+    "before_sha256": "166399c4ec3b4024656c67ae25624909d15d2dc00cd22eadd3c165ab8c4cfdaa",
+    "continuation_sha256": "164c9eb555c46b16e053983f1a423710bf4edde6b90f7437f78fb53a5dc61dbd",
+    "block_count": 4,
+    "line_count": 4
+  },
+  "circ_bc_3432_20090203.xml#art5": {
+    "before_sha256": "0a237e5bc24af150d42067901aa3446408991cca324ad0334ac757446b82ea91",
+    "continuation_sha256": "2fca48f6a3a07583b96c17ffd4789bbb84a5b732347291b8d5805abcfc54fc2d",
+    "block_count": 38,
+    "line_count": 39
+  },
+  "circ_bc_3432_20090203.xml#art6": {
+    "before_sha256": "40ed8e34c1f9c5022562522a85c5d6aa0056d818a4eaf6ba78df71232ebf11c5",
+    "continuation_sha256": "b5f7434f20d6cca5de7147dbf05878720ec6b4aac19f2359c979c064a029a7d5",
+    "block_count": 3,
+    "line_count": 3
+  },
+  "circ_bc_3432_20090203.xml#art9": {
+    "before_sha256": "443d3ae82af8c230931d21284d61f68ae14e4871cef14531e31117bcac007cd6",
+    "continuation_sha256": "88a4ad0031a4b91defebb8ceccf63333dfa93e0657a13ef6eab20f58a2393faa",
+    "block_count": 6,
+    "line_count": 7
+  },
+  "circ_bc_3432_20090203.xml#art12": {
+    "before_sha256": "1439cb2e6f92dae87beba58745f23f5b398f40ac13702a41cc1a129de7f0741e",
+    "continuation_sha256": "49d2d26df01e85c1927112e532481c8c7afe7cd7093f3eae2dcc7c687f471958",
+    "block_count": 8,
+    "line_count": 11
+  },
+  "circ_bc_3432_20090203.xml#art13": {
+    "before_sha256": "016d64c3198964c6227dfecd6e27e1bf257a2e85fe7acf97d1159f14a8006a61",
+    "continuation_sha256": "6c2b04bea34178fd647443d130b5912824b67773c69c0896ec7a47cff5494115",
+    "block_count": 5,
+    "line_count": 5
+  },
+  "circ_bc_3432_20090203.xml#art14": {
+    "before_sha256": "2b1e76f75c6a8eb4a4cc2dcc3fd96a550693fa713383a45da994be69b1420334",
+    "continuation_sha256": "2a1dcb0cfc64dd18a07f9fc0dc90a6b0938dca38d0249c29c8e92c4f2139bee9",
+    "block_count": 8,
+    "line_count": 8
+  },
+  "circ_bc_3432_20090203.xml#art15": {
+    "before_sha256": "60c9e096c4b8472c757521dd4ba5876ec12a06797aaed2cea9b50c9f2cad5341",
+    "continuation_sha256": "c7020ff2f9daeae1f73047af781f8773012d966e394947b67e45c5462c29ce97",
+    "block_count": 4,
+    "line_count": 6
+  },
+  "circ_bc_3432_20090203.xml#art17": {
+    "before_sha256": "50063e2d1213a1f4cb444f83387046384edfd8c04ed037e322a7f00800dcc593",
+    "continuation_sha256": "dbe42c3a6a9de59adbd5e9ce5aabcf32dbb09319693aa250b9bf08e40606d4a4",
+    "block_count": 4,
+    "line_count": 4
+  },
+  "circ_bc_3432_20090203.xml#art18": {
+    "before_sha256": "646ba39f1d89ccd11727c721d0e36b3a178293db18c48fb774d854049518403c",
+    "continuation_sha256": "0124e60b27f2c64947cfd3058e39c499b6cec9f2e9a32446dbbe6178aa5beaea",
+    "block_count": 7,
+    "line_count": 10
+  },
+  "circ_bc_3432_20090203.xml#art24": {
+    "before_sha256": "fb95f297036d15bd33c587cd042be04287045e2d9ee7a3e41678142728deed71",
+    "continuation_sha256": "32b4f114f2b0f4914e043abe7d717df698a3534358bdf37be34582fe990958f9",
+    "block_count": 8,
+    "line_count": 8
+  },
+  "circ_bc_3432_20090203.xml#art25": {
+    "before_sha256": "777551d872de778de9c5ee659f6e1e785a98d76d648336e1d3c1937003128173",
+    "continuation_sha256": "3c958e1728232fef8623dc84645f75d24fa5048863796783b8e5bd214b36c13d",
+    "block_count": 5,
+    "line_count": 6
+  },
+  "circ_bc_3432_20090203.xml#art26": {
+    "before_sha256": "134fcef422c996e55f73cd5f6d3ca5419cc69e86935786f85326ecde600c7cb1",
+    "continuation_sha256": "16783958b65500a479d8c9a3d677dd6ccc4533d11e1e6aa1b14f640ba60c0123",
+    "block_count": 6,
+    "line_count": 8
+  },
+  "circ_bc_3432_20090203.xml#art34": {
+    "before_sha256": "47c3fbfddcf1c0d5823117687969f2bcc01a3a195fa492d146ae2b42230e20e7",
+    "continuation_sha256": "7f2ae5730fd20909a2d71811213f636226eb8cc02a42fd4a7103fbc9723efedb",
+    "block_count": 9,
+    "line_count": 10
+  },
+  "circ_bc_3432_20090203.xml#art35": {
+    "before_sha256": "db220e9f6dd605a0424b2a3ab9004c80cc078ff13d690d0471cb6b4dfd122544",
+    "continuation_sha256": "3aebc9509fd27885582881eca1d85e6586b022ec4f138e426385f84d1273ed24",
+    "block_count": 15,
+    "line_count": 16
+  },
+  "circ_bc_3432_20090203.xml#art38": {
+    "before_sha256": "26ed553ea1b3199652e885a360d2c35b787fdcc6ff5a4fb88f81788bd0f9ee5a",
+    "continuation_sha256": "220bfa1efba37074593e44865b061ba58a4d3b068fd9ae108d38f0bac2bb0963",
+    "block_count": 6,
+    "line_count": 8
+  },
+  "decreto_59566_19661114.xml#art13": {
+    "before_sha256": "6a30ac0260a7469c552f5f198e46ece0c25a0862ea2156fde737c3141dae51fd",
+    "continuation_sha256": "895bd5337655727ac3e3abf7c187cca666db9a400eee96e1769caa93949f44e7",
+    "block_count": 19,
+    "line_count": 31
+  },
+  "decreto_8624_20151229.anexo1.xml#art8": {
+    "before_sha256": "40254cb9545a7a6b915521873b2663e61467908727424f5d465478304003d8cd",
+    "continuation_sha256": "0cbde4d9529aa7ed49411f8e309ffccec7f87f50fb801750d3ace121dccfec02",
+    "block_count": 6,
+    "line_count": 9
+  },
+  "decreto_8624_20151229.anexo1.xml#art11": {
+    "before_sha256": "6b75125e22edead2c3c2e21ae1b93073412d432e89ba9690fabde349b0cd68bf",
+    "continuation_sha256": "810149fdd5edff39e74ce2abf7f6e97caf6fe1f36ddedb62deb0ca65c5144265",
+    "block_count": 19,
+    "line_count": 26
+  },
+  "decreto_8624_20151229.anexo1.xml#art12": {
+    "before_sha256": "8a450130597ff0420f061bd5ef902464d4e12d2d0d3171a3766f02a21b573914",
+    "continuation_sha256": "6540579290ecd4c2874255721a6affeae4b0d3f76f510b14cd1ba83b03a81d2d",
+    "block_count": 11,
+    "line_count": 19
+  },
+  "decreto_8624_20151229.anexo1.xml#art13": {
+    "before_sha256": "45941a03ffe5498cea5e647c0ddb9074ef697cefa8dd0434425005672619cca4",
+    "continuation_sha256": "8452ab2b678154a0b3bb2952092829612fbb2f8859d55a585e2d7072604aa30d",
+    "block_count": 6,
+    "line_count": 10
+  },
+  "decreto_8624_20151229.anexo1.xml#art18": {
+    "before_sha256": "7de58c87fe7a973c68796d5d76531ab65741b382667ac20d0ffaa0c73f3fe2ba",
+    "continuation_sha256": "1108caf5b8292fbd28647ac5258222f395e0112c9491ef070a4fa5f760b9d682",
+    "block_count": 8,
+    "line_count": 11
+  },
+  "decreto_8624_20151229.anexo1.xml#art25": {
+    "before_sha256": "898a02329d5c573cf78f709d042b63afffdf20c8f7aa983826f5bdb77cb6ea6a",
+    "continuation_sha256": "d9b339a5324c7a494a95302e0f59dc720254f3f4b2d5938045735e55062fe00d",
+    "block_count": 7,
+    "line_count": 8
+  },
+  "decreto_8624_20151229.anexo1.xml#art29": {
+    "before_sha256": "e155deb6bc276b8c4f316fe3dc0a7fbc2c2aa83fc960f9fe381a1c4205afdfb9",
+    "continuation_sha256": "7792f7aaaef11f90e7898270948df642c96bfb16392c6fc6787a865fe7da8fef",
+    "block_count": 3,
+    "line_count": 3
+  },
+  "decreto_8624_20151229.anexo1.xml#art34": {
+    "before_sha256": "d63ea66c883acc7fdc3bc3e61e25f102441fd7724050bd76693d01850238b8a9",
+    "continuation_sha256": "17066ea6285ce855be7ea895a62fbfeca5285946ad7917adac72c23f2b17ef32",
+    "block_count": 5,
+    "line_count": 6
+  },
+  "decreto_8624_20151229.anexo1.xml#art39": {
+    "before_sha256": "38096bcde0d1ac66e0c33c0f28101fded69921d6da2e60390da022573d7d3e64",
+    "continuation_sha256": "47f8d7827daf4e7bff6c131bc61584616f8de85e1d000a3b2d7e2e8cdce963db",
+    "block_count": 4,
+    "line_count": 5
+  },
+  "decreto_9358_20180430.anexo1.xml#art102": {
+    "before_sha256": "7ea1011a1590599ffa88261835291abf3335cd8c41a0b8edd0841ebe94306983",
+    "continuation_sha256": "580c018a413dbad26c8145f18d8ec6fa2f23db2fc31d5668caf80315240394ac",
+    "block_count": 24,
+    "line_count": 46
+  },
+  "decreto_9358_20180430.anexo1.xml#art112": {
+    "before_sha256": "cd83f6cdbdd37d0142e8854751fbb83c138abd6b227be1d3f2803afe87862f80",
+    "continuation_sha256": "fea63ea492b383069293d3644888a4565ba458b1fb3357625438d1cc77d2bdef",
+    "block_count": 9,
+    "line_count": 11
+  },
+  "decreto_legislativo_92_19751105.anexo1.xml#art2": {
+    "before_sha256": "69d383983010e28547da9836f9f7bf957286f132328ff0df67dcd4205313b955",
+    "continuation_sha256": "4aca571454c762c3f713a11d48e6ceec299e3e117434644229ee739feb1b69dd",
+    "block_count": 3,
+    "line_count": 3
+  },
+  "mp_2228-1_20010906.xml#art11": {
+    "before_sha256": "2f22acc8a38934219dd272b19f7936003aab289b64c3dbb38fc04d934aff67ec",
+    "continuation_sha256": "b14b85f811e0c723aa4cbcba47a2a6bfa6d01b9a7b5bde6253417f2a643b925f",
+    "block_count": 11,
+    "line_count": 20
+  }
+}
